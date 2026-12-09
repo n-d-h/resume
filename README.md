@@ -1,19 +1,9 @@
-# 👋 Hi, I'm Đức Hoàng
+# Resume · Nguyen Duc Hoang
 
-Welcome to my resume page! I'm a passionate developer with experience in **Flutter**, **Java/Spring Boot**, **React**, and **Node.js**, currently exploring cloud technologies and real-time apps.
+Senior Mobile Developer · Flutter, iOS & Android.
 
-This GitHub repository hosts my resume, which is deployed via GitHub Pages.  
-Feel free to **view it live** at:
+**View it live:** https://n-d-h.github.io/resume/ · [Download PDF](https://n-d-h.github.io/resume/resume/NguyenDucHoang_CV.pdf)
 
-🔗 [👉 View My Resume](https://n-d-h.github.io/resume/)
+The page is a single `index.html` (no build step), served by GitHub Pages from the `deploy` branch. The PDF is the same page printed from Chrome.
 
-## 🧑‍💻 About Me
-
-- 🎓 Graduated from FPT University in June, 2024
-- 💼 Around 7 months of experience in Flutter and 5 months with Java/Spring Boot
-- 🛠️ Experienced in mobile and web app development
-- 📫 Reach me at: [hoangduc.codes@gmail.com](mailto:hoangduc.codes@gmail.com)
-
----
-
-Thanks for stopping by! 😊
+Contact: [hoangduc.codes@gmail.com](mailto:hoangduc.codes@gmail.com) · [LinkedIn](https://www.linkedin.com/in/n-d-h/) · [GitHub](https://github.com/n-d-h)
