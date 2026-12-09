@@ -1,63 +1,217 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nguyen Duc Hoang - Resume</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nguyen Duc Hoang — Senior Mobile Developer</title>
+<meta name="description" content="Nguyen Duc Hoang, Senior Mobile Developer: Flutter, iOS and Android apps with AI features, subscriptions and polished UI.">
+<meta property="og:title" content="Nguyen Duc Hoang — Senior Mobile Developer">
+<meta property="og:description" content="Flutter, iOS and Android apps with AI features, subscriptions and polished UI.">
+<style>
+  @page { size: Letter; margin: 0.5in 0.6in 0.45in; }
+  * { box-sizing: border-box; }
+  :root { --ink: #16181d; --body: #33373f; --muted: #6b7280; --line: #e3e5ea; --accent: #1f5fd6; }
+  html { background: #eef0f4; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 9.9pt; line-height: 1.46; color: var(--body); margin: 0;
+    font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased;
+  }
+  .page { max-width: 8.5in; margin: 32px auto; background: #fff; padding: 0.5in 0.6in;
+          border-radius: 12px; box-shadow: 0 1px 3px rgba(16,24,40,.06), 0 12px 32px rgba(16,24,40,.08); }
+  .toolbar { max-width: 8.5in; margin: 24px auto -16px; display: flex; justify-content: flex-end; padding: 0 4px; }
+  .btn { font-size: 10pt; font-weight: 600; color: #fff; background: var(--accent); padding: 8px 16px;
+         border-radius: 999px; text-decoration: none; }
+  .btn:hover { background: #1a51b8; }
+  a { color: inherit; text-decoration: none; }
+  .page a:hover { text-decoration: underline; }
+  b, strong { color: var(--ink); font-weight: 600; }
 
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; }
+  h1 { font-size: 23pt; line-height: 1.05; letter-spacing: -0.3px; margin: 0; font-weight: 700; color: var(--ink); }
+  .title { font-size: 11.5pt; font-weight: 600; color: var(--accent); margin-top: 4px; }
+  .contact { text-align: right; font-size: 8.9pt; line-height: 1.55; white-space: nowrap; }
+  .contact a { color: var(--ink); }
+
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); margin: 12px 0 4px;
+           border-top: 1.5px solid var(--ink); border-bottom: 0.75px solid var(--line); }
+  .stats div { padding: 7px 10px 7px 0; }
+  .stats div + div { padding-left: 12px; border-left: 0.75px solid var(--line); }
+  .stats .n { display: block; font-size: 14pt; font-weight: 700; color: var(--ink); letter-spacing: -0.2px; line-height: 1.15; }
+  .stats .l { display: block; font-size: 8.4pt; color: var(--muted); line-height: 1.3; }
+
+  h2 { font-size: 9pt; text-transform: uppercase; letter-spacing: 1.4px; color: var(--accent); font-weight: 700;
+       margin: 15px 0 7px; display: flex; align-items: center; gap: 10px; }
+  h2::after { content: ""; flex: 1; border-top: 0.75px solid var(--line); }
+  p { margin: 0 0 4px; }
+
+  .job { margin-bottom: 9px; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .co { font-size: 11pt; font-weight: 700; color: var(--ink); }
+  .role { font-size: 10.2pt; font-weight: 700; color: var(--ink); }
+  .meta { color: var(--muted); font-size: 8.9pt; white-space: nowrap; }
+  .blurb { color: var(--muted); margin: 1px 0 4px; }
+  h3 { font-size: 8.4pt; text-transform: uppercase; letter-spacing: 0.9px; color: var(--muted); font-weight: 700; margin: 7px 0 2px; }
+  ul { margin: 0 0 2px; padding-left: 13px; }
+  li { margin-bottom: 3px; padding-left: 1px; }
+  li::marker { color: var(--accent); font-size: 8pt; }
+  .compact li { margin-bottom: 1.5px; }
+  .subrole { margin-top: 9px; padding-top: 7px; border-top: 0.75px solid var(--line); }
+  .skills { display: grid; grid-template-columns: 104px 1fr; row-gap: 3px; }
+  .skills b { font-weight: 600; }
+  .avoid { break-inside: avoid; }
+
+  @media screen and (max-width: 760px) {
+    .page { margin: 0; border-radius: 0; padding: 28px 20px; box-shadow: none; }
+    .toolbar { margin: 16px 20px 0; padding: 0; justify-content: flex-start; }
+    header { flex-direction: column; align-items: flex-start; }
+    .contact { text-align: left; white-space: normal; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .stats div:nth-child(3) { border-left: 0; padding-left: 0; }
+    .row { flex-direction: column; gap: 0; }
+    .skills { grid-template-columns: 1fr; }
+    .skills span { margin-bottom: 4px; }
+  }
+  @media print {
+    html { background: #fff; }
+    .toolbar { display: none; }
+    .page { margin: 0; padding: 0; max-width: none; box-shadow: none; border-radius: 0; }
+  }
+</style>
+</head>
 <body>
 
-    <div class="container">
-        <section class="hero">
-            <img src="images/ava.jpg" alt="Nguyen Duc Hoang Avatar">
-            <h1>Nguyễn Đức Hoàng</h1>
-            <p class="title">• Software Engineer •</p>
-            <caption>
-                <span class="skill">Java</span>
-                <span class="skill">Spring Boot</span>
-                <span class="skill">JavaScript</span>
-		<span class="skill">TypeScript</span>
-                <span class="skill">ReactJs</span>
-		<span class="skill">NodeJs</span>
-                <span class="skill">SQL</span>
-                <span class="skill">Flutter</span>
-                <span class="skill">Dart</span>
-                <span class="skill">HTML</span>
-                <span class="skill">CSS</span>
-            </caption>
-            
-        </section>
+<div class="toolbar"><a class="btn" href="resume/NguyenDucHoang_CV.pdf" download>Download PDF</a></div>
 
-        <section class="social-links">
-            <div><h3><span>Connect with me</span></h3></div>
-            
-            <!-- Gmail -->
-            <a href="mailto:hoangduc.codes@gmail.com">
-                <img alt="DucHoang | Gmail" width="28px" src="images/Gmail.svg" />
-            </a>
-            
-            <!-- LinkedIn -->
-            <a rel="noopener" href="https://www.linkedin.com/in/n-d-h/" target="_blank">
-                <img alt="DucHoang | Linkedin" width="28px" src="images/Linkedin.svg" />
-            </a>
-            
-            <!-- GitHub -->
-            <a rel="noopener" href="https://github.com/n-d-h" target="_blank">
-                <img alt="DucHoang | GitHub" width="28px" src="images/git.png" />
-            </a>
-        </section>
-        
+<main class="page">
+<header>
+  <div>
+    <h1>Nguyen Duc Hoang</h1>
+    <div class="title">Senior Mobile Developer · Flutter, iOS &amp; Android</div>
+  </div>
+  <div class="contact">
+    <a href="mailto:hoangduc.codes@gmail.com">hoangduc.codes@gmail.com</a><br>
+    <a href="https://www.linkedin.com/in/n-d-h/">linkedin.com/in/n-d-h</a> · <a href="https://github.com/n-d-h">github.com/n-d-h</a><br>
+    Ho Chi Minh City, Vietnam (GMT+7) · Remote
+  </div>
+</header>
 
-        <section class="resume-section">
-            <!-- <h2>My Resume</h2> -->
-            <embed src="resume/NguyenDucHoang_CV.pdf" type="application/pdf">
-        </section>
+<div class="stats">
+  <div><span class="n">4 apps</span><span class="l">live on the App Store</span></div>
+  <div><span class="n">200K+</span><span class="l">Gala iOS downloads, 4.5★</span></div>
+  <div><span class="n">5 apps</span><span class="l">on the design system I led</span></div>
+  <div><span class="n">17 months</span><span class="l">from Junior to Senior</span></div>
+</div>
 
-    </div>
+<h2>Summary</h2>
+<p>Mobile developer building consumer AI and subscription apps end to end: Flutter apps with native iOS and Android
+pieces when needed, LLM features, Firebase backends, paywalls, analytics and store releases. Core contributor on
+<b>Gala</b> and main developer on <b>Home AI</b>. I work agent-first every day (Claude Code, OpenCode, LiteLLM) with
+clear specs, code review and tests on every change.</p>
+
+<h2>Experience</h2>
+
+<div class="job">
+  <div class="row">
+    <div><span class="co">carrots</span> · Barcelona, Spain</div>
+    <div class="meta">May 2025 – Present · Remote</div>
+  </div>
+  <div class="blurb">Consumer app company shipping AI, utility and subscription apps on iOS and Android, including
+    <a href="https://apps.apple.com/us/app/ai-art-image-generator-gala/id6736942377">Gala</a>,
+    <a href="https://apps.apple.com/us/app/home-ai-room-garden-design/id6758859635">Home AI</a>,
+    <a href="https://apps.apple.com/us/app/faxnow-fax-from-iphone/id6621245997">FaxNow</a> and
+    <a href="https://apps.apple.com/us/app/codenow-qr-barcode-scanner/id6621245752">CodeNow</a>.</div>
+
+  <div class="row">
+    <div class="role">Senior Mobile Developer</div>
+    <div class="meta">Oct 2026 – Present</div>
+  </div>
+
+  <h3>AI features</h3>
+  <ul>
+    <li><b>In-app AI assistant:</b> built an assistant for an upcoming app end to end: LLM function calling with a multi-step tool loop, streaming responses to Flutter and user-confirmed actions, backed by automated tests.</li>
+    <li><b>Generative images:</b> shipped 5 features in Home AI (object removal and replacement, floor swap, wall recolor, reference styles) via Cloud Functions; AI filters, hairstyle try-on and avatar training in Gala.</li>
+  </ul>
+
+  <h3>Native iOS &amp; Android</h3>
+  <ul>
+    <li><b>Widgets &amp; Live Activities:</b> SwiftUI WidgetKit widgets and a Live Activity, with matching Kotlin home-screen widgets on Android.</li>
+    <li><b>Native UI in Flutter:</b> PHPicker plugin, UISwitch platform view and a native UITabBar with the iOS 26 Liquid Glass search tab; moved an Apple Maps plugin to Swift Package Manager and fixed clustering and zoom performance.</li>
+  </ul>
+
+  <h3>Reliability, payments &amp; growth</h3>
+  <ul>
+    <li><b>Cold-start hardening:</b> traced black-screen crashes and missing images in Crashlytics; added timeouts and fallbacks for Remote Config, RevenueCat and localization OTA, and recovery for purged iOS caches.</li>
+    <li><b>Paywalls:</b> RevenueCat paywalls with Remote Config variants, caching, retries and clear error states; attribution passed into RevenueCat.</li>
+    <li><b>Analytics:</b> wrote Home AI's tagging plan and used funnels, Crashlytics and support feedback to drive UX fixes.</li>
+  </ul>
+
+  <h3>Backend, release &amp; tooling</h3>
+  <ul>
+    <li><b>Subscription backend (FaxNow):</b> webhook that releases unused fax numbers when subscriptions expire, with a retry queue and atomic account deletion.</li>
+    <li><b>Store compliance:</b> App Store Connect webhook that syncs review status to Remote Config and Slack.</li>
+    <li><b>Release &amp; migrations:</b> Fastlane (TestFlight, Firebase App Distribution, Shorebird patches) and GitLab CI; led Isar → ObjectBox, qr_code_scanner → mobile_scanner and gen-l10n (9 locales) migrations.</li>
+    <li><b>Design system:</b> Figma tokens → type-safe Dart theme pipeline; led the shared design system used by 5 apps, with a Widgetbook catalog.</li>
+    <li><b>QA tooling:</b> in-app QA menu, live analytics event viewer and Appium (XCUITest) so coding agents can verify flows on real iPhones.</li>
+    <li><b>AI web product (pre-launch):</b> also building a web app with Next.js, TypeScript and Firebase, agent-first with Claude Code: I set milestones, approve task briefs and gate every change with tests and CI.</li>
+  </ul>
+
+  <div class="row subrole">
+    <div class="role">Junior Mobile Developer</div>
+    <div class="meta">May 2025 – Sep 2026</div>
+  </div>
+  <ul class="compact">
+    <li><b>2025:</b> started on CodeNow, then Gala (main AI image app); built the design tokens and Widgetbook.</li>
+    <li><b>2026:</b> took on whole apps: Home AI's AI features, FaxNow's subscription backend, then new AI apps on a shared app template.</li>
+    <li><b>Sep 2026:</b> back on CodeNow to rework scanning (batch scans, custom QR codes, product lookup).</li>
+  </ul>
+</div>
+
+<div class="job avoid">
+  <div class="row">
+    <div><span class="co">EyeQ Tech</span> · Flutter Developer</div>
+    <div class="meta">Nov 2024 – Feb 2025 · Ho Chi Minh City</div>
+  </div>
+  <div class="blurb">Android app for an AI-assisted crab-farming operation.</div>
+  <ul>
+    <li><b>Real-time guidance:</b> hands-free mode streaming live video over WebRTC (LiveKit) to an AI vision system, with spoken instructions, device checks and session recordings.</li>
+    <li><b>Farm operations:</b> tanks, trays, check-ins and assessments with offline-first SQLite sync, GraphQL/REST, QR scanning and push notifications; BLoC and GetIt.</li>
+  </ul>
+</div>
+
+<div class="job avoid">
+  <div class="row">
+    <div><span class="co">Internships</span></div>
+    <div class="meta">2023 – 2024 · Ho Chi Minh City</div>
+  </div>
+  <ul class="compact">
+    <li><b>LHD Technology Services</b> · Flutter (Jun–Aug 2024): on the team building <a href="https://apps.apple.com/us/app/qu%C3%A1n-quen/id6502036102"><b>Quán Quen</b></a>, a restaurant reservation app, and its staff app Quán Quen Store (both live on the App Store).</li>
+    <li><b>Golden Cloud Solutions</b> · Java/React (Sep–Oct 2024): Spring Boot + React HRM SaaS, JWT auth, RBAC.</li>
+    <li><b>FPT Software</b> · Java (Feb–Apr 2023): learning-management system (syllabus, classes, roles).</li>
+  </ul>
+</div>
+
+<div class="avoid">
+<h2>Skills</h2>
+<div class="skills">
+  <b>Mobile</b><span>Flutter / Dart (primary) · Swift, SwiftUI, UIKit, WidgetKit, Live Activities · Kotlin · platform channels</span>
+  <b>Architecture</b><span>Clean architecture · BLoC, Provider, Riverpod · get_it · Dio, GraphQL · Hive, Isar, ObjectBox, SQLite</span>
+  <b>AI</b><span>LLM tool calling and agents · SSE streaming · Gemini, OpenAI, Anthropic · MCP · Claude Code, OpenCode, LiteLLM</span>
+  <b>Backend</b><span>Firebase (Functions, Firestore, Auth, Storage, Remote Config) · Node.js, TypeScript · Next.js · Spring Boot</span>
+  <b>Growth</b><span>RevenueCat · AppsFlyer, Appstack · Firebase Analytics, Crashlytics, Performance · A/B tests</span>
+  <b>Quality</b><span>flutter_test, Jest, Vitest, Playwright · Appium (XCUITest) · Widgetbook</span>
+  <b>Delivery</b><span>Fastlane · Shorebird · GitHub Actions, GitLab CI · App Store Connect and Google Play releases</span>
+  <b>Languages</b><span>English (professional) · Vietnamese (native)</span>
+</div>
+
+<h2>Education</h2>
+<div class="row">
+  <div><b>FPT University</b> · B.Sc. Software Engineering · GPA 7.8/10</div>
+  <div class="meta">2020 – 2024</div>
+</div>
+<p>Capstone: <b>Pagepals</b>, a book-seminar marketplace (Flutter, Spring Boot, GraphQL, Zoom SDK, Firebase).</p>
+</div>
+</main>
 
 </body>
-
 </html>
